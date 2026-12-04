@@ -968,6 +968,17 @@ main {
     margin: 0 auto;
 }
 
+/* Three location/gift cards stay a similar size to the previous two-card row */
+.location-card-row {
+    max-width: 1520px;
+}
+
+a.main-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
 .main-card {
     flex: 1;
     position: relative;
