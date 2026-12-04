@@ -968,9 +968,21 @@ main {
     margin: 0 auto;
 }
 
-/* Three location/gift cards stay a similar size to the previous two-card row */
+/* Match the outer width of the four Our Team photos (1200px grid minus 20px side padding) */
 .location-card-row {
-    max-width: 1520px;
+    width: 100%;
+    max-width: 1160px;
+}
+
+.location-card-row .main-card {
+    aspect-ratio: 3 / 2;
+}
+
+@media (min-width: 1201px) {
+    .location-card-row {
+        width: min(1160px, calc(100vw - 104px));
+        max-width: 100%;
+    }
 }
 
 a.main-card {
